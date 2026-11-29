@@ -417,3 +417,4 @@ Rust_20261126
 Rust_20261127
 Rust_20261128
 Rust_20261129
+Escape from Tarkov_20261129
