@@ -433,3 +433,7 @@ Rust_20261209
 ARC Raiders_20261211
 Rust_20261211
 Escape from Tarkov_20261211
+Escape from Tarkov_20261212
+ARC Raiders_20261212
+Rust_20261212
+Path of Exile 2_20261212
